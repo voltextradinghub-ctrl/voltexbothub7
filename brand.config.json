@@ -79,7 +79,7 @@
         "css_variable_prefix": "--brand"
     },
     "platform": {
-        "name": "Powered by VoltexTradingHub",
+        "name": "VoltexTradingHub",
         "i18n": {
             "default_language": "EN"
         },
